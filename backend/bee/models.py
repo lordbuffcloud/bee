@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/bee/models.py: bee module
+# gold on black. sting once.
+
 from pydantic import BaseModel, Field
 from typing import Any, Dict, List, Optional, Union
 

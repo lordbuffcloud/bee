@@ -1,5 +1,7 @@
 # Onboarding
 
+gold on black. sting once.
+
 1. Create a Telegram bot with BotFather and set `TELEGRAM_BOT_TOKEN`.
 2. Set `OPENAI_API_KEY` and `ELEVENLABS_API_KEY` in `.env`.
 3. Optional: set `OPENAI_TRANSCRIBE_MODEL` for Whisper-based YouTube transcription.

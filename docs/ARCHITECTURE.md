@@ -1,5 +1,7 @@
 # Architecture
 
+gold on black. sting once.
+
 ## Services
 - `backend/`: FastAPI runtime, Telegram bot, heartbeat, memory tooling
 - `frontend/`: React "Hive Manager"

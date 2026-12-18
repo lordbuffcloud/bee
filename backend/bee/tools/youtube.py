@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/bee/tools/youtube.py: bee module
+# gold on black. sting once.
+
 from __future__ import annotations
 
 import asyncio

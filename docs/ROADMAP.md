@@ -1,5 +1,7 @@
 # Roadmap
 
+gold on black. sting once.
+
 - Implement EvermemOS schema and auth flow
 - Add real web search and scrape providers
 - Add YouTube transcription provider

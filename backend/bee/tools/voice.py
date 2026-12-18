@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/bee/tools/voice.py: bee module
+# gold on black. sting once.
+
 import httpx
 
 

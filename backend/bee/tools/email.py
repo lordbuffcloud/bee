@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/bee/tools/email.py: bee module
+# gold on black. sting once.
+
 import smtplib
 from email.message import EmailMessage
 

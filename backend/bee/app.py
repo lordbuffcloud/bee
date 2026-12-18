@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/bee/app.py: bee module
+# gold on black. sting once.
+
 import asyncio
 from datetime import datetime
 from fastapi import FastAPI

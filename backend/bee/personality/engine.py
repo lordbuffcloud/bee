@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/bee/personality/engine.py: bee module
+# gold on black. sting once.
+
 from dataclasses import dataclass, field
 from datetime import datetime
 

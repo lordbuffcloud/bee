@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/main.py: bee module
+# gold on black. sting once.
+
 import uvicorn
 from dotenv import find_dotenv, load_dotenv
 
