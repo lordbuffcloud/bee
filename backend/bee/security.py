@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/bee/security.py: bee module
+# gold on black. sting once.
+
 from dataclasses import dataclass
 from datetime import datetime
 from typing import List

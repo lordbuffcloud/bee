@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/smoke_tests.py: bee module
+# gold on black. sting once.
+
 import os
 import sys
 import httpx

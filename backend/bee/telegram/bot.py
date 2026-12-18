@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# backend/bee/telegram/bot.py: bee module
+# gold on black. sting once.
+
 import asyncio
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import CommandStart

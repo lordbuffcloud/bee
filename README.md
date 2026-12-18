@@ -1,5 +1,7 @@
 # B.E.E. (Binary Executive Engine)
 
+gold on black. sting once.
+
 B.E.E. is an OpenClaw-style agent platform with a hive manager UI, Telegram interface, and an opinionated memory + heartbeat system.
 
 ## Highlights
